@@ -7,7 +7,7 @@ const slides = [
     id: 1,
     title: <>Your Health, Our Priority.<br /><span className="highlight-teal">Expert Care.</span></>,
     desc: "Compassionate care. Advanced technology. Better health for a better tomorrow.",
-    img: "/assets/lyvin_hero_bg.png",
+    img: "/assets/lyvin_health_hub_banner.png?v=2",
     mobileImg: "/assets/mobile1.png",
     doctor: {
       name: "Expert Specialist",
